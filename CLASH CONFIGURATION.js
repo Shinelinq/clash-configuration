@@ -183,6 +183,14 @@ const REMOTE_RULESETS = [
     icon: "https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/GitHub.png",
   },
   {
+    name: "Apple",
+    policy: "PROXY",
+    behavior: "domain",
+    format: "yaml",
+    url: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/apple.yaml",
+    icon: "https://cdn.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Apple.png",
+  },
+  {
     name: "PayPal",
     policy: "PROXY",
     behavior: "domain",
@@ -260,9 +268,10 @@ const REMOTE_RULESET_DISPLAY_ORDER = [
   "Google",
   "YouTube",
   "GitHub",
+  "Apple",
+  "PayPal",
   "SteamCN",
   "Steam",
-  "PayPal",
   "广告拦截",
 ];
 
@@ -325,7 +334,7 @@ const REMOTE_RULESET_ICONS = Object.fromEntries(
 const CUSTOM_RULE_GROUPS = {
   "linux.do": {
     policy: "PROXY",
-    icon: "https://linux.do/uploads/default/original/3X/9/d/9dd49731091ce8656e94433a26a3ef36062b3994.png",
+    icon: "https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons@main/png/linuxdo.png",
     rules: [
       "DOMAIN-SUFFIX,linux.do"
     ]
